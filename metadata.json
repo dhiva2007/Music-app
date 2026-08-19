@@ -1,0 +1,6 @@
+{
+  "name": "Music Player",
+  "description": "A modern and intuitive music web app with built-in tracks, audio visualizer, equalizer, and custom audio file support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
